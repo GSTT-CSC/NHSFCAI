@@ -415,7 +415,7 @@
       '</dl>' +
       conditionsBlock('You must also be able to confirm:', [
         'You can release 2 days a week of your time for the 12 months duration of the fellowship.',
-        'A Sponsor confirms funding by email to the faculty by 11 Dec 2026, or you declare yourself self-funding on the application form.'
+        'A Sponsor confirms funding by email to the faculty by 11 Dec 2026, 12:00 noon GMT, or you declare yourself self-funding on the application form.'
       ]) +
       '</div>';
   }
