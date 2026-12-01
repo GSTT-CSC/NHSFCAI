@@ -27,7 +27,7 @@ Prospective sponsors should [contact the faculty](mailto:gstt.aifellowship@nhs.n
 
 We accept sponsorship for clinicians providing NHS services from any organisation. There are four models of sponsorship, depending on who is being sponsored and how their AI project placement is found.
 
-|                                                        | **Sponsor specifies the number of posts and eligibility criteria for [competitive recruitment](/apply#competitive-applicants)** <br>Deadline 21 Sep 2026 | **Sponsor nominates an individual for [non-competitive recruitment](/apply#nominated-applicants)** <br>Deadline 11 Dec 2026 |
+|                                                        | **Sponsor specifies the number of posts and eligibility criteria for [competitive recruitment](/apply#competitive-applicants)** <br>Deadline 21 Sep 2026 | **Sponsor nominates an individual for [non-competitive recruitment](/apply#nominated-applicants)** <br>Deadline 11 Dec 2026, 12:00 noon GMT |
 |--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | **Fellow is matched competitively to a [vetted AI project](/supervisors) from our pool** | *Model 1* <br>Typical for organisations with a demarcated educational jurisdiction or membership. <br><br>E.g. regional deaneries specify eligibility by geography and training stage; professional societies specify eligibility by society membership. | *Model 2* <br>Sponsor targets the career development of an individual, usually to fill a specific skill gap in the organisation. <br><br>E.g. training a future Clinical Information Officer or Clinical Safety Officer. |
 | **Fellow is matched directly to a pre-allocated, [vetted AI project](/supervisors) submitted by the sponsor** | *Model 3* <br>Most suitable for sponsors with known AI projects, and no specific person to attach to them. <br><br>E.g. a grant-funded clinical AI project with underspend for the financial year; industry deployments into the NHS. | *Model 4* <br>Both fellow and project are pre-allocated. The fellowship adds value to existing work through its educational components and access to a national community of expertise. <br><br>E.g. a PhD candidate with a clinical AI project underway. |
@@ -36,7 +36,7 @@ We accept sponsorship for clinicians providing NHS services from any organisatio
 ## Key deadlines
 
 * **21 Sep 2026**: Expression of interest deadline for sponsoring competitive applicant posts
-* **11 Dec 2026**: Expression of interest deadline for sponsors nominated applicant (non-competitive) posts
+* **11 Dec 2026** 12:00 noon GMT: Expression of interest deadline for sponsors nominated applicant (non-competitive) posts
 * **{{ site.fellowship_start | date: "%-d %b %Y" }}**: Fellowship Cohort 6 begins
 
 ## Sponsor webinar
@@ -94,7 +94,7 @@ Under Models 1 and 3, you can also specify further eligibility criteria for the 
 
 Yes. Models 2 and 4 are non-competitive routes that ringfence a post for a named individual. These are usually used to target a specific skill gap in your organisation, such as training a future Clinical Information Officer or Clinical Safety Officer.
 
-For these models, express your interest by **11 December 2026**, rather than the 21 September deadline that applies to competitive posts. The nominated individual still applies through the normal application form as a nominated applicant, and must meet the Essential criteria of the [Person Specification](/apply#person-specification) at interview.
+For these models, express your interest by **12:00 noon GMT on 11 December 2026**, rather than the 21 September deadline that applies to competitive posts. The nominated individual still applies through the normal application form as a nominated applicant, and must meet the Essential criteria of the [Person Specification](/apply#person-specification) at interview.
 
 </details>
 
