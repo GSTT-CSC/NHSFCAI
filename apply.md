@@ -257,15 +257,12 @@ No. Prior experience of coding, programming, or AI is not part of the essential 
 **What counts as an NHS Employer?**
 {: #nhs-employer}
 
-For the eligibility criteria, an NHS Employer means one of the organisations listed in [Annex 1 of the NHS Terms and Conditions of Service Handbook](https://www.nhsemployers.org/publications/tchandbook#annex-1---nhs-employers). The list differs for each UK nation.
+For the eligibility criteria, an NHS Employer means one of the organisations listed in [Annex 1 of the NHS Terms and Conditions of Service Handbook](https://www.nhsemployers.org/publications/tchandbook#annex-1---nhs-employers). The list differs for each UK nation:
 
-In England, NHS Employers are NHS trusts (including Foundation Trusts), special health authorities, Integrated Care Boards, NHS England (incorporating NHS Improvement, NHS Digital and Health Education England), the National Institute for Health and Care Excellence, the Health Research Authority, NHS Blood and Transplant, the NHS Business Service Authority, the NHS Counter Fraud Authority, NHS Resolution, and the Health Services Safety Investigations Body.
-
-In Northern Ireland, NHS Employers are the HSC Board, HSC Trusts, the Public Health Agency, the Business Services Organisation, the Patient and Client Council, and HSC Special Agencies.
-
-In Scotland, NHS Employers are health boards and special health boards.
-
-In Wales, NHS Employers are NHS trusts, local health boards, and Special Health Authorities.
+* **England:** NHS trusts (including Foundation Trusts), special health authorities, Integrated Care Boards, NHS England (incorporating NHS Improvement, NHS Digital and Health Education England), the National Institute for Health and Care Excellence, the Health Research Authority, NHS Blood and Transplant, the NHS Business Service Authority, the NHS Counter Fraud Authority, NHS Resolution, and the Health Services Safety Investigations Body.
+* **Northern Ireland:** the HSC Board, HSC Trusts, the Public Health Agency, the Business Services Organisation, the Patient and Client Council, and HSC Special Agencies.
+* **Scotland:** health boards and special health boards.
+* **Wales:** NHS trusts, local health boards, and Special Health Authorities.
 
 
 **As a competitive applicant, why is my combination of profession, career stage, and region not eligible for a regional post?**
@@ -283,18 +280,18 @@ Career stages are selected in which this fellowship is expected to be a developm
 For earlier career stages, there are limited opportunities to apply the experience in transformational AI projects in the NHS.
 
 
-**Which doctors and dentists can apply only as nominated applicants?**
+**I'm a doctor or a dentist. Which route am I eligible for?**
 {: #faq-trainee-eligibility}
 
-Doctors and dentists who:
+If you hold a confirmed National Training Number (NTN) on a UK specialty training programme leading to Certificate of Completion of Training (CCT) in its own right for the duration of the post, with a projected CCT date after {{ site.fellowship_end | date: "%-d %b %Y" }} once [extended for the fellowship](#cct-extension), you can apply as either a competitive or a nominated applicant.
 
-* are foundation trainees
-* are on a non-run-through core programme (including Internal Medicine Training)
-* will CCT on or before {{ site.fellowship_end | date: "%-d %b %Y" }}, after accounting for the [extension from the fellowship](#cct-extension)
-* are post-CCT, or not in training
-* do not hold a confirmed National Training Number (NTN) at the time of application
+Otherwise, you can apply only as a nominated applicant. This includes if you are:
 
-For competitive applicants, medical/dental trainees must hold a confirmed NTN on a specialty training programme leading to Certificate of Completion of Training (CCT) in its own right for the duration of the post.
+* a foundation trainee
+* on a non-run-through core programme (including Internal Medicine Training)
+* not allocated a confirmed NTN at the time of application
+* due to CCT on or before {{ site.fellowship_end | date: "%-d %b %Y" }}, after accounting for the extension from the fellowship
+* post-CCT, or not in training
 
 **When calculating a CCT date for eligibility criteria, should a specialty trainee take into account the extension to training from doing the fellowship itself?**
 {: #cct-extension}
@@ -304,9 +301,9 @@ Yes. Recalculate your projected CCT date assuming you undertake the fellowship a
 For example, a full-time trainee whose current projected CCT date is on or after 18 March 2028 would typically be eligible. If you are already training less than full time or out of programme, the extension depends on your working pattern. In all cases, eligibility is based on your recalculated CCT date as confirmed by your Training Programme Director on the *Approval in Principle* form.
 
 
-**Does being out of programme during the fellowship affect my eligibility as a doctor/dentist?**
+**Is eligibility affected by a doctor/dentist being out of programme during the fellowship dates while still holding a valid National Training Number for a specialty training programme leading to CCT in its own right for the duration of the post?**
 
-No. Being in or out of programme does not affect eligibility, as long as you hold a valid NTN on a specialty training programme leading to CCT in its own right for the duration of the post.
+No. The status of being in or out of programme does not affect eligibility, only the allocation of a valid National Training Number.
 
 
 **Can I apply if I almost meet the eligibility criteria?**
@@ -322,7 +319,7 @@ No. Current fellows and alumni are not eligible.
 
 
 <details markdown="1">
-<summary>Sponsorship (nominated applicants)</summary>
+<summary>Sponsorship</summary>
 
 **Am I eligible if I have a sponsor who will directly fund a post for me as an NHS applicant?**
 
@@ -415,9 +412,9 @@ The educational content of the fellowship is not expected to align sufficiently 
 
 **Is the fellowship free?**
 
-For competitive applicants, yes. Competitive posts are fully funded: the course fee is covered, and 0.4 FTE salary is reimbursed to the fellow's Employer.
+Competitive posts are fully funded: the course fee is covered, and 0.4 FTE salary is reimbursed to the fellow's Employer.
 
-For nominated applicants, no. The £8000 course fee is met by a [Sponsor](/nhs-sponsor) or by the applicant ([self-funded](#faq-self-sponsor)). There is no salary cover unless agreed with the Sponsor.
+For nominated applicants, the £8000 course fee is met by a [Sponsor](/nhs-sponsor) or by the applicant ([self-funded](#faq-self-sponsor)). There is no salary cover unless agreed with the Sponsor.
 
 **Does the fellowship pay my salary directly?**
 
@@ -494,10 +491,9 @@ It depends on your route.
 
 **How competitive is recruitment?**
 
-For competitive posts, in Cohort 5 there were 310 eligible applicants for 34 posts, an overall competition ratio of more than 9:1. Ratios differed between regions.
+In Cohort 5, there were 310 eligible applicants for 34 competitively allocated posts. The global competition ratio for posts was therefore >9:1.
+Regional competition ratios differed from this figure.
 At the interview stage, the competition ratio is 2:1, i.e. 2 eligible applicants are interviewed for each competitively allocated post.
-
-Nominated applicants do not compete for a post, but must meet the Essential criteria at interview.
 
 **If I am unsuccessful in recruitment as a competitive applicant, can I change my mind and apply as a nominated applicant?**
 {: #faq-switch-to-nominated}
@@ -514,7 +510,7 @@ The interview panel consists of fellowship faculty, AI supervisors, and regional
 **How should I prepare for the interview?**
 {: #faq-interview-preparation}
 
-Interviewees are scored against the Essential and Desirable criteria of the [Person Specification](#person-specification). Competitive applicants are awarded posts on this score. Nominated applicants must meet the Essential criteria to be offered a post.
+Interviewees are assessed according to the Essential and Desirable criteria of the [Person Specification](#person-specification).
 Consider how to show evidence of meeting these criteria with real-world examples, particularly through participation in digital transformation projects in healthcare.
 
 **Can the faculty review my CV or provide any specific further advice on my application?**
@@ -543,7 +539,7 @@ Applicants will rank the projects they are eligible to be matched to.
 The highest scoring applicant from the interview stage in each pool will be matched to their highest ranked project.
 The next highest scoring applicant is matched to their highest ranked project remaining, etc. until all posts are filled.
 
-This applies to competitive applicants and to nominated applicants without a pre-allocated project. [BSH](#faq-bsh-matching), [T-Pro](#faq-tpro-matching) and [SWHS](#faq-swhs-matching) posts are matched within their own project pools.
+Applicants with a pre-allocated project are not part of this process. [BSH](#faq-bsh-matching), [T-Pro](#faq-tpro-matching) and [SWHS](#faq-swhs-matching) posts are matched within their own project pools.
 
 **As a competitive applicant in a Regional post, can I be matched to a project in a different region?**
 
