@@ -262,9 +262,10 @@ $nhs-muted: #425563;
   }
 }
 
-// The interview timetable. One row per applicant pool, ordered by date, so the
-// date and count columns take only the width they need and the pool names get
-// the rest.
+// The interview timetable: one row per applicant pool, in the eligibility
+// matrix's order (regional pools by region, then BSH, T-Pro and SWHS). The date
+// and count columns take only the width they need and the pool names get the
+// rest.
 .interview-timetable {
   th:first-child,
   td:first-child,

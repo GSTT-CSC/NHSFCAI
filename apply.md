@@ -142,19 +142,19 @@ Pools with no post in this cycle hold no interview.
 
 | Interview date | Applicant pool | # Posts |
 |----------------|----------------|---------|
-| 13 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North East &amp; Yorkshire](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-east-and-yorkshire-region/): Yorkshire &amp; Humber | 1       |
-| 13-14 Jan 2027 | <span class="route-chip is-regional">Regional</span> Scotland | 6       |
 | 14 Jan 2027 | <span class="route-chip is-regional">Regional</span> [East of England](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/) | 1       |
 | 15 Jan 2027 | <span class="route-chip is-regional">Regional</span> [London](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/london-region/) | 4       |
-| 19 Jan 2027 | <span class="route-chip is-swhs">SWHS</span> | 1       |
-| 19 Jan 2027 | <span class="route-chip is-regional">Regional</span> [South West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/south-west-region/) | 3       |
+| 13 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North East &amp; Yorkshire](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-east-and-yorkshire-region/): Yorkshire &amp; Humber | 1       |
+| 28 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-west-region/) | 3       |
 | 25 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Kent Surrey Sussex](https://kss.hee.nhs.uk/about-us/our-trusts/) | 3       |
 | 25 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Thames Valley](https://thamesvalley.hee.nhs.uk/about-us/region-map) | 3       |
 | 26 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Wessex](https://wessex.hee.nhs.uk/about/wessex-region-map/) | 2       |
+| 19 Jan 2027 | <span class="route-chip is-regional">Regional</span> [South West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/south-west-region/) | 3       |
 | 27 Jan 2027 | <span class="route-chip is-regional">Regional</span> Northern Ireland | 1       |
-| 28 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-west-region/) | 3       |
+| 13-14 Jan 2027 | <span class="route-chip is-regional">Regional</span> Scotland | 6       |
 | TBC, within<br>26-29 Jan 2027 | <span class="route-chip is-bsh">BSH</span> | 1       |
-| TBC, within<br>26-29 Jan 2027 | <span class="route-chip is-tpro">T-Pro</span> | 1       |
+| 26 Jan 2027 | <span class="route-chip is-tpro">T-Pro</span> | 1       |
+| 19 Jan 2027 | <span class="route-chip is-swhs">SWHS</span> | 1       |
 {: .interview-timetable}
 
 The number of posts listed is illustrative and not final.<br>
