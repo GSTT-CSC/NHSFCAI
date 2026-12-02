@@ -142,25 +142,25 @@ Pools with no post in this cycle hold no interview.
 
 | Interview date | Applicant pool | # Posts |
 |----------------|----------------|---------|
-| 13 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North East &amp; Yorkshire](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-east-and-yorkshire-region/): Yorkshire &amp; Humber | 1       |
-| 13-14 Jan 2027 | <span class="route-chip is-regional">Regional</span> Scotland | 6       |
 | 14 Jan 2027 | <span class="route-chip is-regional">Regional</span> [East of England](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/east-of-england-region/) | 1       |
 | 15 Jan 2027 | <span class="route-chip is-regional">Regional</span> [London](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/london-region/) | 4       |
-| 19 Jan 2027 | <span class="route-chip is-swhs">SWHS</span> | 1       |
-| 19 Jan 2027 | <span class="route-chip is-regional">Regional</span> [South West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/south-west-region/) | 3       |
+| 13 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North East &amp; Yorkshire](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-east-and-yorkshire-region/): Yorkshire &amp; Humber | 1       |
+| 28 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-west-region/) | 3       |
 | 25 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Kent Surrey Sussex](https://kss.hee.nhs.uk/about-us/our-trusts/) | 3       |
 | 25 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Thames Valley](https://thamesvalley.hee.nhs.uk/about-us/region-map) | 3       |
 | 26 Jan 2027 | <span class="route-chip is-regional">Regional</span> South East: [Wessex](https://wessex.hee.nhs.uk/about/wessex-region-map/) | 2       |
+| 19 Jan 2027 | <span class="route-chip is-regional">Regional</span> [South West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/south-west-region/) | 3       |
 | 27 Jan 2027 | <span class="route-chip is-regional">Regional</span> Northern Ireland | 1       |
-| 28 Jan 2027 | <span class="route-chip is-regional">Regional</span> [North West](https://www.england.nhs.uk/system-and-organisational-oversight/system-directory/north-west-region/) | 3       |
+| 13-14 Jan 2027 | <span class="route-chip is-regional">Regional</span> Scotland | 6       |
 | TBC, within<br>26-29 Jan 2027 | <span class="route-chip is-bsh">BSH</span> | 1       |
-| TBC, within<br>26-29 Jan 2027 | <span class="route-chip is-tpro">T-Pro</span> | 1       |
+| 26 Jan 2027 | <span class="route-chip is-tpro">T-Pro</span> | 1       |
+| 19 Jan 2027 | <span class="route-chip is-swhs">SWHS</span> | 1       |
 {: .interview-timetable}
 
 The number of posts listed is illustrative and not final.<br>
 Interview dates are indicative and may change during the application cycle.
 
-The [T-Pro](#faq-tpro-fellows), [BSH](#faq-bsh-fellows) and [SWHS](#faq-swhs-fellows) FAQ sections below cover project matching for those posts in full.
+The [BSH](#faq-bsh-fellows), [T-Pro](#faq-tpro-fellows) and [SWHS](#faq-swhs-fellows) FAQ sections below cover project matching for those posts in full.
 </details>
 
 <details markdown="1" id="nominated-applicants">
@@ -254,13 +254,6 @@ If your question is not answered below, please [contact the faculty](mailto:gstt
 No. Prior experience of coding, programming, or AI is not part of the essential criteria of the [Person Specification](#person-specification). Previous fellows have been recruited without such experience. 
 
 
-**Do I need to have an idea for a clinical AI project when I apply to this fellowship?**
-
-No, but you can apply with one as a nominated applicant.
-AI projects and hosting teams in the NHS are proposed to the faculty by AI supervisors. Successful **competitive** applicants are [matched to these projects](#faq-project-matching) on interview score following the interview stage, as are nominated applicants without a pre-allocated project.
-If you already have an idea for a project, the [nominated applicant](#nominated-applicants) route lets you arrange a [pre-allocated project](#faq-specific-project) with a named [supervisor](/supervisors), ringfenced for you. This pathway is not available to competitive applicants.
-
-
 **What counts as an NHS Employer?**
 {: #nhs-employer}
 
@@ -290,28 +283,34 @@ Career stages are selected in which this fellowship is expected to be a developm
 For earlier career stages, there are limited opportunities to apply the experience in transformational AI projects in the NHS.
 
 
-**Is a doctor/dentist eligible if they are: a foundation trainee, on a non-run-through core programme (including Internal Medicine Training), will CCT on or before {{ site.fellowship_end | date: "%-d %b %Y" }} (after accounting for the extension from the fellowship), post-CCT, not in training, or not allocated a confirmed NTN at the time of application?**
+**Which doctors and dentists can apply only as nominated applicants?**
 {: #faq-trainee-eligibility}
 
-These applicants are eligible only as nominated applicants. For competitive applicants, medical/dental trainees must hold a confirmed National Training Number on a specialty training programme leading to Certificate of Completion of Training (CCT) in its own right for the duration of the post.
+Doctors and dentists who:
+
+* are foundation trainees
+* are on a non-run-through core programme (including Internal Medicine Training)
+* will CCT on or before {{ site.fellowship_end | date: "%-d %b %Y" }}, after accounting for the [extension from the fellowship](#cct-extension)
+* are post-CCT, or not in training
+* do not hold a confirmed National Training Number (NTN) at the time of application
+
+For competitive applicants, medical/dental trainees must hold a confirmed NTN on a specialty training programme leading to Certificate of Completion of Training (CCT) in its own right for the duration of the post.
 
 **When calculating a CCT date for eligibility criteria, should a specialty trainee take into account the extension to training from doing the fellowship itself?**
 {: #cct-extension}
 
 Yes. Recalculate your projected CCT date assuming you undertake the fellowship at 0.4 FTE from {{ site.fellowship_start }} to {{ site.fellowship_end }}. For a full-time trainee, this adds about 4.8 months. The recalculated CCT date must be after {{ site.fellowship_end }}.
 
-For example, a full-time trainee whose current projected CCT date is on or after 18 March 2028 would typically be eligible. If you are already training less than full time or out of programme, the extension depends on your working pattern. In all cases, eligibility is based on your recalculated CCT date as confirmed by your Training Programme Director on the *Approval In Principle Form*.
+For example, a full-time trainee whose current projected CCT date is on or after 18 March 2028 would typically be eligible. If you are already training less than full time or out of programme, the extension depends on your working pattern. In all cases, eligibility is based on your recalculated CCT date as confirmed by your Training Programme Director on the *Approval in Principle* form.
 
 
-**Is eligibility affected by a doctor/dentist being out of programme during the fellowship dates while still holding a valid National Training Number for a specialty training programme leading to CCT in its own right for the duration of the post?**
+**Does being out of programme during the fellowship affect my eligibility as a doctor/dentist?**
 
-No. The status of being in or out of programme does not affect eligibility, only the allocation of a valid National Training Number.
-
+No. Being in or out of programme does not affect eligibility, as long as you hold a valid NTN on a specialty training programme leading to CCT in its own right for the duration of the post.
 
 
 **Can I apply if I almost meet the eligibility criteria?**
 {: #faq-borderline-eligibility}
-
 
 Applicants who believe they are borderline eligible should [contact the faculty](mailto:gstt.aifellowship@nhs.net) to clarify before applying. 
 
@@ -323,38 +322,38 @@ No. Current fellows and alumni are not eligible.
 
 
 <details markdown="1">
-<summary>Sponsorship</summary>
+<summary>Sponsorship (nominated applicants)</summary>
 
 **Am I eligible if I have a sponsor who will directly fund a post for me as an NHS applicant?**
 
-
 Yes, this is the nominated applicant route. Your Sponsor should read the [information for NHS Sponsors](/nhs-sponsor) then [contact the faculty](mailto:gstt.aifellowship@nhs.net) to discuss arrangements as early as possible.
+
+**I represent the sponsor for a prospective NHS applicant, how do I proceed?**
+
+Please read the [information for NHS Sponsors](/nhs-sponsor) then [contact the faculty](mailto:gstt.aifellowship@nhs.net) to discuss potential arrangements as early as possible.
+
+**When must my Sponsor confirm funding?**
+
+By 11 Dec 2026, 12:00 noon GMT. Your Sponsor must [email the faculty](mailto:gstt.aifellowship@nhs.net) to confirm funding by this deadline. You will not be interviewed without this confirmation.
+
+Self-funded applicants do not need to send this email.
 
 **Can I sponsor myself?**
 {: #faq-self-sponsor}
 
+Yes. Read the [information for NHS Sponsors](/nhs-sponsor) then declare on the application form that you are self-funding. Upon successful interview, self-funded applicants receive a secure payment link to confirm their post. Project matching and entry to the fellowship are contingent on receipt of the course fee. You must release 0.4 FTE for the duration of the fellowship. There is no salary cover for self-funded fellows.
 
-Yes. Read the [information for NHS Sponsors](/nhs-sponsor) then declare yourself as self-sponsoring on the application form. Upon successful interview, self-funded applicants receive a secure payment link to confirm their post. Project matching and entry to the fellowship are contingent on receipt of the funds for the course fee.  You must release 0.4 FTE for the duration of the fellowship. There is no salary cover for self-funded fellows.
-
-Self-funding does not replace *Approval In Principle*. You must still obtain it from a third-party Approver at your employer, and cannot be your own Approver. If you do not have a known employer for the fellowship start date of {{ site.fellowship_start }}, we cannot accept your application.
-
+Self-funding does not replace *Approval in Principle*. You must still obtain it from a third-party Approver at your employer, and [cannot be your own Approver](#faq-own-approver). If you do not have a known employer for the fellowship start date of {{ site.fellowship_start }}, we cannot accept your application.
 
 **Can the faculty help me to identify a suitable sponsor?**
-
 
 No. Due to the high volume of applicants, the faculty cannot help with such requests.
 
 **Can you accommodate a bespoke arrangement through sponsorship?**
 {: #faq-bespoke-arrangement}
 
-
-Potentially yes. Please [contact the faculty](mailto:gstt.aifellowship@nhs.net) if you require a bespoke arrangement through sponsorship. 
+Potentially yes. Please [contact the faculty](mailto:gstt.aifellowship@nhs.net) if you require a bespoke arrangement through sponsorship.
 Note that last minute requests for bespoke arrangements are difficult to accommodate due to logistics.
-
-**I represent the sponsor for a prospective NHS applicant, how do I proceed?**
-
-
-Please read the [information for NHS Sponsors](/nhs-sponsor) then [contact the faculty](mailto:gstt.aifellowship@nhs.net) to discuss potential arrangements as early as possible.
 
 </details>
 
@@ -374,7 +373,7 @@ Fellowship time is not allocated to non-fellowship activity, which includes but 
 
 No. Having a lower time commitment is not suitable for the learning objectives of the programme. 
 The educational activities and project placements are structured to deliver the learning objectives of the fellowship curriculum based on a 0.4 FTE unbanded working pattern.
-For this reason, your Approver must confirm that this time can be released as part of your Approval In Principle.
+For this reason, your Approver must confirm that this time can be released as part of your Approval in Principle.
 
 **Can I compress the fellowship into a shorter and more intensive placement?**
 
@@ -392,7 +391,7 @@ Either, as long as your total working pattern, including the fellowship, is no m
 * If you work 0.6 FTE, you can add the fellowship as 2 extra days (1.0 FTE in total), or take it from your existing days (0.2 FTE other work plus 0.4 FTE fellowship).
 * If you work 0.8 FTE, you must reduce your other work to 0.6 FTE or less.
 
-You must agree the arrangement with your Approver, who confirms it as part of your *Approval In Principle*.
+You must agree the arrangement with your Approver, who confirms it as part of your *Approval in Principle*.
 
 **Are the workshops compulsory, and when do they take place?**
 
@@ -416,64 +415,68 @@ The educational content of the fellowship is not expected to align sufficiently 
 
 **Is the fellowship free?**
 
-Posts for competitive applicants are fully funded for eligible applicants: 0.4 FTE salary is reimbursed to the fellow's Employer, and course fee covered.
-Nominated applicants cover these elements through either a Sponsor or self-funding.
+For competitive applicants, yes. Competitive posts are fully funded: the course fee is covered, and 0.4 FTE salary is reimbursed to the fellow's Employer.
+
+For nominated applicants, no. The £8000 course fee is met by a [Sponsor](/nhs-sponsor) or by the applicant ([self-funded](#faq-self-sponsor)). There is no salary cover unless agreed with the Sponsor.
 
 **Does the fellowship pay my salary directly?**
 
-No. The fellowship is not your Employer. 
-<br>For successful competitive applicants, your existing Employer is reimbursed for your salary (0.4 FTE for 12 months) to release your time for the fellowship post. The salary that the Employer is reimbursed is determined by the Employer’s quote at the start of the fellowship.  
-<br>For successful nominated applicants, your salary arrangements are at the discretion of your Sponsor.
+No. The fellowship is not your Employer.
 
-**Is there travel/subsistence expenses to support attendance at in-person workshops?**
+For successful competitive applicants, your existing Employer is reimbursed for your salary (0.4 FTE for 12 months) to release your time for the fellowship post. The amount reimbursed is based on your Employer's quote at the start of the fellowship.
 
-Yes for competitive applicants. This is paid up front and then reclaimed through mechanisms specified by the funder.
-There is no automatic cover for such expenses for nominated applicants.
+For successful nominated applicants, your salary arrangements are at the discretion of your Sponsor.
+
+**Are travel and subsistence expenses covered for in-person workshops?**
+
+Yes, for competitive applicants. Fellows pay up front, then reclaim the costs through the process the funder specifies.
+Nominated applicants have no automatic cover for these expenses.
 
 **What happens if I move to a new employer (e.g. rotating through training) during the fellowship?**
 
-Where salary is reimbursed, this is transferred to your new Employer where relevant.
+If your salary is reimbursed (competitive posts), the reimbursement transfers to your new Employer.
 
 </details>
 
 
 <details markdown="1" id="faq-approval-in-principle">
-<summary>Approval In Principle</summary>
+<summary>Approval in Principle</summary>
+
+**Why is *Approval in Principle* required?**
+
+*Approval in Principle* is essential for governance, as the programme involves real-world deployments of AI at NHS host sites. Your Approver confirms independently that you are an employee in good standing, and that your time can be released for the fellowship. Without that independent assurance, we cannot place you in a project.
 
 **Who can be my Approver?**
 {: #faq-who-can-be-approver}
 
 Your Approver must be a responsible person with decision-making power over your working pattern from the fellowship start date, {{ site.fellowship_start }}. For applicants in training, this is your training programme director. For all other applicants, this is your line manager.
 
-**Does the *Approval In Principle Form* submission from my Approver have the same deadline as the application form?**
+**Can I be my own Approver?**
+{: #faq-own-approver}
 
-Yes. The deadline is the same as listed in the Key Dates above. 
+No. Self-approval is not possible. Your *Approval in Principle* must come from a third party: a responsible person at your employer (or your training programme, where relevant) with decision-making power over your working pattern as of the fellowship start date. There are no exceptions to this, including for self-funded applicants. Self-approval removes the independent assurance that *Approval in Principle* exists to provide, which is an unacceptable governance risk.
 
-**Must I submit the application form before I seek an *Approval In Principle Form* submission from my Approver?**
+If your only role is as a self-employed locum, then no responsible third party holds decision-making power over your working pattern. Unfortunately this means you will not have a suitable Approver and cannot be interviewed. If your arrangement is less clear-cut, [contact the faculty](mailto:gstt.aifellowship@nhs.net) before applying.
+
+**Can a different person to the named Approver I listed in my application form submit my *Approval in Principle* form?**
+
+No. *Approval in Principle* must come from the named Approver listed in the applicant's application form.
+
+**Is my Approver automatically prompted to submit the *Approval in Principle* form?**
+
+No. It is the responsibility of the applicant to send the link to the *Approval in Principle* form to their Approver, after discussing the application with them.
+
+**Must I submit the application form before I ask my Approver to submit the *Approval in Principle* form?**
 
 No. The order of submissions has no effect on the application.
 
-**Is my Approver automatically prompted to submit the *Approval In Principle Form*?**
+**Does the *Approval in Principle* form have the same deadline as the application form?**
 
-No. It is the responsibility of the applicant to send the link to the *Approval In Principle Form* to their Approver, after discussing the application with them.
+Yes. The deadline is the same as listed in the [Key dates](#key-dates-and-how-to-apply) above. The form closes automatically at the deadline and late submissions are not accepted. It is the applicant's responsibility to make sure their Approver submits it in time.
 
-**What happens if I cannot get the appropriate person to submit my *Approval In Principle Form*?**
+**What happens if I cannot get the appropriate person to submit my *Approval in Principle* form?**
 
-You will not be interviewed, and therefore cannot join the programme. *Approval In Principle* is essential for governance as the programme involves real-world deployments of AI at NHS host sites. Your Approver confirms independently that you are an employee in good standing, and that your time can be released for the fellowship. Without that independent assurance, we cannot place you in a project.
-
-The submission portal closes automatically and late submissions are not accepted. It is the applicant's responsibility to ensure this has happened.
-
-**Can a different person to the named Approver I listed in my application form submit my *Approval In Principle Form*?**
-
-No. Approval in principle must come from the named Approver listed in the applicant's application form. 
-
-**Can I be my own Approver?**
-
-No. Self-approval is not possible. Your *Approval In Principle* must come from a third party: a responsible person at your employer (or your training programme, where relevant) with decision-making power over your working pattern as of the fellowship start date. There are no exceptions to this, including for self-funded applicants.
-
-*Approval In Principle* is essential for governance as the programme involves real-world deployments of AI at NHS host sites. Your Approver confirms independently that you are an employee in good standing, and that your time can be released for the fellowship. Self-approval removes that independent assurance, which is an unacceptable governance risk.
-
-If your only role is as a self-employed locum, then no responsible third party holds decision-making power over your working pattern. Unfortunately this means you will not have a suitable Approver and cannot be interviewed. If your arrangement is less clear-cut, [contact the faculty](mailto:gstt.aifellowship@nhs.net) before applying.
+You will not be interviewed, and therefore cannot join the programme.
 
 </details>
 
@@ -482,19 +485,19 @@ If your only role is as a self-employed locum, then no responsible third party h
 <summary>Recruitment and interview</summary>
 
 
-**How competitive is recruitment?**
-
-In Cohort 5, there were 310 eligible applicants for 34 competitively allocated posts. The global competition ratio for posts was therefore >9:1.
-Regional competition ratios differed from this figure.
-At the interview stage, the competition ratio is 2:1, i.e. 2 eligible applicants are interviewed for each competitively allocated post.
-
-
 **How many stages of recruitment are there?**
 
-There are 2 stages of recruitment: shortlist and interview. 
-In the shortlisting stage, eligible applicants are scored according to responses on their online application. 
-The highest scoring applicants from the shortlisting stage are then invited to a remote interview. 
-The scores from interview are used to competitively match successful applicants to their choice of project. 
+It depends on your route.
+
+* **Competitive applicants** go through 2 stages: shortlisting and interview. At shortlisting, eligible applicants are scored on their responses in the online application, and the highest scoring are invited to a remote interview. Posts are then awarded on interview score, and successful applicants are [matched to projects](#faq-project-matching) on interview score from their ranked preferences.
+* **Nominated applicants** are not shortlisted. Applicants who meet the [entry requirements](#nominated-applicants) are invited to a remote interview, where they must meet the Essential criteria of the [Person Specification](#person-specification). Successful nominated applicants without a pre-allocated project are then [matched to projects](#faq-project-matching) on interview score.
+
+**How competitive is recruitment?**
+
+For competitive posts, in Cohort 5 there were 310 eligible applicants for 34 posts, an overall competition ratio of more than 9:1. Ratios differed between regions.
+At the interview stage, the competition ratio is 2:1, i.e. 2 eligible applicants are interviewed for each competitively allocated post.
+
+Nominated applicants do not compete for a post, but must meet the Essential criteria at interview.
 
 **If I am unsuccessful in recruitment as a competitive applicant, can I change my mind and apply as a nominated applicant?**
 {: #faq-switch-to-nominated}
@@ -511,7 +514,7 @@ The interview panel consists of fellowship faculty, AI supervisors, and regional
 **How should I prepare for the interview?**
 {: #faq-interview-preparation}
 
-Interviewees are assessed according to the Essential and Desirable criteria of the [Person Specification](#person-specification).
+Interviewees are scored against the Essential and Desirable criteria of the [Person Specification](#person-specification). Competitive applicants are awarded posts on this score. Nominated applicants must meet the Essential criteria to be offered a post.
 Consider how to show evidence of meeting these criteria with real-world examples, particularly through participation in digital transformation projects in healthcare.
 
 **Can the faculty review my CV or provide any specific further advice on my application?**
@@ -528,13 +531,19 @@ No. Recruitment is coordinated nationally in an annual cycle according to the ti
 <details markdown="1" id="faq-projects-and-matching">
 <summary>Projects and matching</summary>
 
+**Do I need to have an idea for a clinical AI project when I apply to this fellowship?**
+
+No. AI projects and hosting teams in the NHS are proposed to the faculty by AI supervisors, and most fellows are [matched to these projects](#faq-project-matching) after interview.
+If you already have an idea for a project, the [nominated applicant](#nominated-applicants) route lets you arrange a [pre-allocated project](#faq-specific-project) with a named [supervisor](/supervisors), ringfenced for you. This is not available to competitive applicants.
+
 **How does project matching happen?**
 {: #faq-project-matching}
 
+Applicants will rank the projects they are eligible to be matched to.
+The highest scoring applicant from the interview stage in each pool will be matched to their highest ranked project.
+The next highest scoring applicant is matched to their highest ranked project remaining, etc. until all posts are filled.
 
-Applicants will rank the projects they are eligible to be matched to. 
-The highest scoring applicant from the interview stage in each pool will be matched to their highest ranked project. 
-The next highest scoring applicant is matched to their highest ranked project remaining, etc. until all posts are filled. 
+This applies to competitive applicants and to nominated applicants without a pre-allocated project. [BSH](#faq-bsh-matching), [T-Pro](#faq-tpro-matching) and [SWHS](#faq-swhs-matching) posts are matched within their own project pools.
 
 **As a competitive applicant in a Regional post, can I be matched to a project in a different region?**
 
@@ -548,12 +557,12 @@ Where necessary, fellows will hold an honorary contract or Letter of Access with
 **What should I do if I only want to do a specific project in the fellowship?**
 {: #faq-specific-project}
 
-As a nominated applicant, an applicant may arrange a pre-allocated AI project with a named [supervisor](/supervisors). A [submission of a project proposal](/assets/docs/FCAI_C6_Project_Template.docx) is required and the supervisor and applicant should [contact the faculty](mailto:gstt.aifellowship@nhs.net) when applying in this case.
-<br><br>To be matched to a specific project in a competitive post, an applicant should go through the normal application process. 
-There will be an opportunity to rank projects by preference. 
-The applicant should rank only projects they would want to do on the fellowship year. 
-If the applicant scores highly enough in the interview stage, they will be matched to such a project. 
-Otherwise, if there are no projects remaining that the applicant has ranked when it comes to the matching step, they will not have a post on the fellowship. 
+As a nominated applicant, you may arrange a pre-allocated AI project with a named [supervisor](/supervisors). A [submission of a project proposal](/assets/docs/FCAI_C6_Project_Template.docx) is required, and you and your supervisor should [contact the faculty](mailto:gstt.aifellowship@nhs.net) when applying.
+
+As a competitive applicant, you cannot arrange a specific project in advance, but you choose which projects to rank at the matching stage.
+Rank only projects you would want to do in the fellowship year.
+If you score highly enough at interview, you will be matched to one of them.
+If none of the projects you ranked remain when your turn comes, you will not have a post on the fellowship.
 
 **What if there are no projects that directly align with my clinical specialty or background?**
 
@@ -565,8 +574,52 @@ The experience from any project will involve significant amounts of transferable
 </details>
 
 
-<details markdown="1" id="faq-tpro-fellows">
+<details markdown="1" id="faq-bsh-fellows">
+<summary>BSH posts</summary>
 
+**What is BSH?**
+
+The British Society for Haematology (BSH) funds posts for BSH members (full or associate members) in the NHS Fellowship in Clinical AI.
+These posts are reserved exclusively for applicants who are BSH members, and will link to projects relating to Haematology. 
+
+**Are there Haematology themed AI projects available?**
+
+Yes. The BSH and fellowship faculty have identified projects relevant to the specialty theme of AI in Haematology and details will be released during the recruitment cycle.  
+These are “BSH-badged projects”, and first priority for them is reserved exclusively for BSH posts.
+
+**Can any member of the BSH apply?**
+
+No. BSH applicants also need to meet the profession and career stage criteria in the [competitive applicant eligibility table](#competitive-applicant-eligibility-table).
+
+**Can BSH applicants from any region apply for BSH-badged projects in any other region?**
+{: #faq-bsh-any-region}
+
+Yes. BSH applicants can apply from any NHS region. 
+However, in practice, it is the applicant's responsibility to ensure that they are able to commute to their project location through the fellowship year, and this is not resourced by the BSH or by the fellowship itself. The offer for a fellowship post may be withdrawn if the applicant is unable to demonstrate a feasible plan for commuting to their project location.
+Please [contact the faculty](mailto:gstt.aifellowship@nhs.net) for more specific information on geographical availability of such projects.
+
+**How will BSH membership be checked?**
+
+BSH applicants enter their BSH membership number in the application form, which will be checked against the membership registry of the BSH. 
+
+**How does project matching work for BSH posts?**
+{: #faq-bsh-matching}
+
+Applicants will rank the BSH-badged projects according to their preference.
+The highest scoring BSH applicant from the interview stage will be matched to their highest ranked BSH-badged project. 
+The next highest scoring BSH applicant is matched to their highest ranked BSH-badged project remaining, etc. until all BSH posts are filled.
+If there are BSH-badged projects that are still available after the BSH posts have been appointed, these become available projects in the regional matching process.
+
+**What happens if a BSH applicant does not obtain a BSH post?**
+
+BSH applicants who do not obtain one of the BSH posts after interview are automatically considered in the applicant pool associated with their region.
+The applicant could be matched to a project in that region depending on their interview score.
+It is possible to be matched to a BSH-badged project through this route, depending on regional availability. 
+
+</details>
+
+
+<details markdown="1" id="faq-tpro-fellows">
 <summary>T-Pro posts</summary>
 
 **What is T-Pro?**
@@ -591,51 +644,6 @@ The next highest scoring applicant is matched to their highest ranked T-Pro-badg
 </details>
 
 
-<details markdown="1" id="faq-bsh-fellows">
-<summary>BSH posts</summary>
-
-**What is BSH?**
-
-The British Society for Haematology (BSH) funds posts for BSH members (full or associate members) in the NHS Fellowship in Clinical AI.
-These posts are reserved exclusively for applicants who are BSH members, and will link to projects relating to Haematology. 
-
-**Are there Haematology themed AI projects available?**
-
-Yes. The BSH and fellowship faculty have identified projects relevant to the specialty theme of AI in Haematology and details will be released during the recruitment cycle.  
-These are “BSH-badged projects”, and first priority for them is reserved exclusively for BSH posts.
-
-**Can any member of the BSH apply?**
-
-No. BSH applicants also need to meet the profession and career stage eligibility criteria specified in the Eligibility section.
-
-**Can BSH applicants from any region apply for BSH-badged projects in any other region?**
-{: #faq-bsh-any-region}
-
-Yes. BSH applicants can apply from any NHS region. 
-However, in practice, it is the applicant's responsibility to ensure that they are able to commute to their project location through the fellowship year, and this is not resourced by the BSH or by the fellowship itself. The offer for a fellowship post may be withdrawn if the applicant is unable to demonstrate a feasible plan for commuting to their project location.
-Please contact the faculty (gstt.aifellowship@nhs.net) for more specific information on geographical availability of such projects.
-
-**How will BSH membership be checked?**
-
-BSH applicants enter their BSH membership number in the application form, which will be checked against the membership registry of the BSH. 
-
-**How does project matching work for BSH posts?**
-{: #faq-bsh-matching}
-
-Applicants will rank the BSH-badged projects according to their preference.
-The highest scoring BSH applicant from the interview stage will be matched to their highest ranked BSH-badged project. 
-The next highest scoring BSH applicant is matched to their highest ranked BSH-badged project remaining, etc. until all BSH posts are filled.
-If there are BSH-badged projects that are still available after the BSH posts have been appointed, these become available projects in the regional matching process.
-
-**What happens if a BSH applicant does not obtain a BSH post?**
-
-BSH applicants who do not obtain one of the BSH posts after interview are automatically considered in the applicant pool associated with their region.
-The applicant could be matched to a project in that region depending on their interview score.
-It is possible to be matched to a BSH-badged project through this route, depending on regional availability. 
-
-</details>
-
-
 <details markdown="1" id="faq-swhs-fellows">
 <summary>SWHS posts</summary>
 
@@ -649,7 +657,7 @@ These posts link to AI projects at the South West Healthcare Centre of Digital E
 Applicants must be an HCPC registered Clinical Scientist, or a scientist registered with the [Academy for Healthcare Science](https://ahcs.ac.uk) (AHCS) or the [Register of Clinical Technologists](https://www.therct.org.uk) (RCT).
 Applicants on the Higher Specialist Scientist Training (HSST) programme are not eligible for SWHS posts.
 Applicants must be able to travel to the South West Healthcare Centre of Digital Excellence based at UWE Bristol at least 1 day a week for project work.
-SWHS applicants also need to meet the profession and career stage eligibility criteria specified in the Eligibility section, including having an NHS Employer in the South West.
+SWHS applicants also need to meet the profession and career stage criteria in the [competitive applicant eligibility table](#competitive-applicant-eligibility-table), including having an [NHS Employer](#nhs-employer) in the South West.
 
 **What AI projects are available for SWHS posts?**
 

@@ -86,7 +86,7 @@ No. Where necessary, fellows hold an honorary contract or Letter of Access with 
 
 **Who is eligible to be sponsored?**
 
-Clinicians providing NHS services, from any organisation. The fellow must have approval in principle from their employer (or training programme, where relevant) for less than full time working, so that 0.4 FTE can be released for the fellowship alongside their clinical work or training. See the [Approval In Principle](/apply) guidance for applicants.
+Clinicians providing NHS services, from any organisation. The fellow must have approval in principle from their employer (or training programme, where relevant) for less than full time working, so that 0.4 FTE can be released for the fellowship alongside their clinical work or training. See the [Approval in Principle](/apply#faq-approval-in-principle) guidance for applicants.
 
 Under Models 1 and 3, you can also specify further eligibility criteria for the posts you fund, such as geography, training stage, or membership of your organisation. Applicants must still meet the Essential criteria of the [Person Specification](/apply#person-specification) at interview.
 
