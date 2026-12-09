@@ -5,7 +5,7 @@ title: Supporting Literature
 description: Supporting literature describing the benefits and outputs of the NHS Fellowship in Clinical AI.
 ---
 
-Find below the supporting literature which describes the benefits and outputs of the programme, newest first:
+Find below the supporting literature which describes the benefits and outputs of the programme, including policy from England, Scotland and Wales, newest first:
 
 <!-- Supporting Literature -->
 <div class="data-table-wrap">
