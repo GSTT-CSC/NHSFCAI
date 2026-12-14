@@ -223,7 +223,7 @@ preferences.
       <td>Communicates effectively with key stakeholders in clinical AI including: hospital management, patients, clinicians, regulatory bodies, and software developers</td>
     </tr>
     <tr>
-      <td>Works energetically as a vital member of an agile multidisciplinary team including data scientists, medical physicists, IT, health economists, and clinicians</td>
+      <td>Works energetically as a vital member of an adaptable multidisciplinary team including data scientists, medical physicists, IT, health economists, and clinicians</td>
     </tr>
     <tr>
       <td>Has advanced ICT proficiency (e.g. using advanced functions in Office applications), and the ability to rapidly learn new skills and solve technical problems</td>
