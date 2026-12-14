@@ -495,6 +495,14 @@ In Cohort 5, there were 310 eligible applicants for 34 competitively allocated p
 Regional competition ratios differed from this figure.
 At the interview stage, the competition ratio is 2:1, i.e. 2 eligible applicants are interviewed for each competitively allocated post.
 
+**I'm eligible for more than one applicant pool. Which pool will I be interviewed in?**
+{: #faq-multiple-pools}
+
+If you are shortlisted for interview in more than one [applicant pool](#interview-dates-and-number-of-posts) as a competitive applicant, you will be interviewed in the pool in which you are the stronger candidate, based on your ranked shortlisting score.
+You cannot choose which pool you are interviewed in. If you do not want to be entered into a pool, you must remove your eligibility for it in your application form.
+
+If you do not obtain a post in the pool you are interviewed in, your interview score will be considered in the other pools you are eligible for.
+
 **If I am unsuccessful in recruitment as a competitive applicant, can I change my mind and apply as a nominated applicant?**
 {: #faq-switch-to-nominated}
 
