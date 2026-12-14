@@ -459,6 +459,10 @@ If your only role is as a self-employed locum, then no responsible third party h
 
 No. *Approval in Principle* must come from the named Approver listed in the applicant's application form.
 
+**Can an email or other form of correspondence from my Approver serve as evidence for my *Approval in Principle*?**
+
+No. Your Approver must submit the *Approval in Principle* form. We cannot accept an email, letter or other correspondence in its place. *Approval in Principle* is a single, standardised process across the whole national recruitment cycle, and the requirement is applied fairly and consistently to every applicant.
+
 **Is my Approver automatically prompted to submit the *Approval in Principle* form?**
 
 No. It is the responsibility of the applicant to send the link to the *Approval in Principle* form to their Approver, after discussing the application with them.
