@@ -9,11 +9,9 @@ application_form: https://forms.cloud.microsoft/e/2WBFyXzfyY
 {% include last-updated.html format="%-d %B %Y" %}
 
 <div class="status-box" markdown="1">
-Status: Applications for Cohort 6 open on 5 October 2026, for an {{ site.fellowship_start }} start.
+Status: Applications for Cohort 6 closed at 23:45 GMT on 10 December 2026.
 
-Applications close at 23:45 GMT on 10 December 2026.
-
-Apply to the [GSTT International Clinical Fellowship Programme (ICFP)](https://www.guysandstthomasevents.co.uk/vpp/icfp/) first to confirm your eligibility, then [apply using the International Application Form]({{ page.application_form }}).
+Interviews are planned for 20-22 January 2027.
 </div>
 
 This application page is for international applicants only. NHS applicants should visit the [NHS applicant page](/apply).
@@ -34,10 +32,10 @@ All applicants require the support of an [institutional sponsor](https://www.guy
 ## Key dates and how to apply
 
 * **Before applying**: Apply to the [GSTT International Clinical Fellowship Programme](https://www.guysandstthomasevents.co.uk/vpp/icfp/) and confirm your eligibility ([ICFP recruitment runs year-round](#faq-icfp-first))
-* **05 Oct 2026**: Applications open
-* **05 Oct 2026**: Applicant webinar with Q&A - [Watch the recording](#applicant-webinar)
-* **10 Dec 2026** 23:45 GMT: [International Application Form]({{ page.application_form }}) deadline
-* **11 Dec 2026**: Shortlisting outcomes and interview invitations sent
+* ~~**05 Oct 2026**: Applications open~~
+* ~~**05 Oct 2026**: Applicant webinar with Q&A~~ - [Watch the recording](#applicant-webinar)
+* ~~**10 Dec 2026** 23:45 GMT: International Application Form deadline~~
+* ~~**11 Dec 2026**: Shortlisting outcomes and interview invitations sent~~
 * **20-22 Jan 2027**: [Remote interviews](#faq-recruitment-and-interview)
 * **Feb 2027**: Outcomes of interviews and [matching of fellows to AI projects](#faq-projects-and-matching)
 * **{{ site.fellowship_start | date: "%-d %b %Y" }}**: Fellowship Cohort 6 begins
