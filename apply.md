@@ -34,8 +34,8 @@ teaching aligned with the [clinical AI curriculum](/curriculum), including bespo
 * ~~**05 Oct 2026**: Applications open~~
 * ~~**05 Oct 2026**: Applicant webinar with Q&A~~ - [Watch the recording](#applicant-webinar)
 * ~~**30 Nov 2026** 23:45 GMT (extended from 16 Nov): Application **and** Approval in Principle deadline (all applications)~~
-* **11 Dec 2026** 12:00 noon GMT: Sponsorship [email confirmation](mailto:gstt.aifellowship@nhs.net) deadline for sponsor-funded nominated applicants
-* **11 Dec 2026**: Shortlisting outcomes and interview invitations sent
+* ~~**11 Dec 2026** 12:00 noon GMT: Sponsorship [email confirmation](mailto:gstt.aifellowship@nhs.net) deadline for sponsor-funded nominated applicants~~
+* ~~**11 Dec 2026**: Shortlisting outcomes and interview invitations sent~~
 * **13-29 Jan 2027**: [Remote interviews](#faq-recruitment-and-interview) (dates per applicant pool listed under [Eligibility](#eligibility))
 * **Feb 2027**: Outcomes of interviews and [matching of fellows to AI projects](#faq-projects-and-matching)
 * **{{ site.fellowship_start | date: "%-d %b %Y" }}**: Fellowship Cohort 6 begins
@@ -223,7 +223,7 @@ preferences.
       <td>Communicates effectively with key stakeholders in clinical AI including: hospital management, patients, clinicians, regulatory bodies, and software developers</td>
     </tr>
     <tr>
-      <td>Works energetically as a vital member of an agile multidisciplinary team including data scientists, medical physicists, IT, health economists, and clinicians</td>
+      <td>Works energetically as a vital member of an adaptable multidisciplinary team including data scientists, medical physicists, IT, health economists, and clinicians</td>
     </tr>
     <tr>
       <td>Has advanced ICT proficiency (e.g. using advanced functions in Office applications), and the ability to rapidly learn new skills and solve technical problems</td>
